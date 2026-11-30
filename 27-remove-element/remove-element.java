@@ -12,13 +12,12 @@ class Solution {
                 j--;
             }
             else{
-                //int temp = nums
                 nums[i] = nums[j];
                 i++;
                 j--;
                 count++;
             }
         }
-        return count;
+        return i;
     }
 }
